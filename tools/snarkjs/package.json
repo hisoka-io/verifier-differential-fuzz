@@ -1,0 +1,8 @@
+{
+  "name": "snarkjs-tool",
+  "private": true,
+  "description": "Pinned snarkjs 0.8.0 install, used only as an external program (CLI and Solidity templates)",
+  "dependencies": {
+    "snarkjs": "0.8.0"
+  }
+}

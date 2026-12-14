@@ -1,0 +1,6 @@
+[package]
+name = "sumprod"
+type = "bin"
+authors = [""]
+
+[dependencies]
